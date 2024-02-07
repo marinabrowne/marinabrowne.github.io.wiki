@@ -1,6 +1,6 @@
 Welcome to the homepage of the MyFamilyTree application.
 
-Current members:
+**Current members:**
 
 Simon Browne (Product Owner, Development Lead, Project Manager)
 
